@@ -409,3 +409,12 @@ More tools: *GitHub profile / [Website](https://www.theseusworkshop.com/)*
 This project is licensed under the **Apache License 2.0**.
 
 See the LICENSE file for details.
+
+## Questions, Feedback & Product Updates
+
+- **Questions:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Bug reports:** [Open the bug report form](https://github.com/HyVoid/Retail-SKU-Concentration-Assortment-Diagnostic-Console/issues/new?template=bug-report.yml)
+
+Please use synthetic or adequately de-identified examples in public issues and discussions.
