@@ -1,0 +1,104 @@
+name: "Product Bug Report"
+description: "Report a reproducible issue in Retail-SKU-Concentration-Assortment-Diagnostic-Console."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve this tool. Please report one issue per submission.
+        Do not include personal data, credentials, customer records, supplier records, or confidential business information.
+        Use fabricated or fully de-identified examples only.
+
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: "Which workflow area is affected?"
+      options:
+        - "Data import or validation"
+        - "Calculation or reconciliation"
+        - "Dashboard or reporting"
+        - "Browser demo"
+        - "Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: "Where did the issue occur?"
+      options:
+        - "Microsoft Excel for Windows"
+        - "Microsoft Excel for Mac"
+        - "Excel for the web"
+        - "Free browser-based demo"
+        - "Google Sheets / imported workbook"
+        - "Other / not sure"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Workbook or tool version"
+      description: "Include the download date, workbook build, or browser demo version if known."
+      placeholder: "e.g. downloaded 2026-12-14; Excel 365"
+    validations:
+      required: true
+
+  - type: input
+    id: worksheet
+    attributes:
+      label: "Affected worksheet, screen, field, or workflow"
+      placeholder: "e.g. Inventory Reconciliation, SKU screen, or Dashboard KPI"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_result
+    attributes:
+      label: "Expected result"
+      description: "Describe what should have happened using synthetic or de-identified data."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual_result
+    attributes:
+      label: "Actual result"
+      description: "Describe what happened instead and include the exact error text where relevant."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the smallest repeatable sequence using synthetic or de-identified data."
+      placeholder: |
+        1. Open the relevant worksheet or screen.
+        2. Enter fabricated sample values.
+        3. Run the calculation or workflow.
+        4. Observe the unexpected result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: safe_example
+    attributes:
+      label: "Synthetic example (optional)"
+      description: "Share column names and fabricated sample rows only. Never paste raw exports or confidential documents."
+      placeholder: |
+        Column names:
+        Fabricated example rows:
+        Approximate row count:
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: "Privacy confirmation"
+      options:
+        - label: "I confirm this report contains no personal data, credentials, confidential records, or unredacted business documents."
+          required: true
